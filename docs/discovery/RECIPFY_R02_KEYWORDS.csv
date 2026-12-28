@@ -1,0 +1,41 @@
+cluster;termo_hipotese;intencao;destino_candidato;prioridade_qualitativa;volume_mensal;concorrencia_ads;dificuldade_seo;status
+calorias;calculadora de calorias dos alimentos;calcular vários alimentos;/ferramentas/calculadora-calorias;P0;;;;nao_medido
+calorias;calculadora de calorias de uma refeição;calcular refeição;/ferramentas/calculadora-calorias;P0;;;;nao_medido
+calorias;calculadora de macronutrientes dos alimentos;total de macros;/ferramentas/calculadora-calorias;P0;;;;nao_medido
+calorias;como calcular calorias de uma receita;total e porção;/ferramentas/calculadora-calorias;P0;;;;nao_medido
+calorias;calcular proteína de uma refeição;total de proteínas;/ferramentas/calculadora-calorias;P0;;;;nao_medido
+alimentos;tabela nutricional de alimentos;consulta catálogo;/alimentos;P0;;;;nao_medido
+alimentos;calorias de alimentos por 100g;consulta catálogo;/alimentos;P0;;;;nao_medido
+alimentos;quantas calorias tem um ovo cozido;consulta estado e porção;/alimentos/ovo-cozido;P0;;;;nao_medido
+alimentos;calorias arroz branco cozido 100g;consulta estado e porção;/alimentos/arroz-branco-cozido;P0;;;;nao_medido
+alimentos;proteína peito de frango grelhado 100g;consulta estado e porção;/alimentos/peito-frango-grelhado;P0;;;;nao_medido
+alimentos;calorias feijão carioca cozido;consulta estado e porção;/alimentos/feijao-carioca-cozido;P0;;;;nao_medido
+alimentos;calorias banana prata;consulta estado e porção;/alimentos/banana-prata;P0;;;;nao_medido
+alimentos;carboidratos batata doce cozida;consulta estado e porção;/alimentos/batata-doce-cozida;P0;;;;nao_medido
+alimentos;calorias aveia em flocos;consulta estado e porção;/alimentos/aveia-flocos;P0;;;;nao_medido
+alimentos;proteínas e calorias de alimentos;consulta catálogo;/alimentos;P0;;;;nao_medido
+medidas;conversor de medidas culinárias;converter medida;/ferramentas/conversor-medidas;P0;;;;nao_medido
+medidas;xícara em gramas farinha de trigo;conversão por ingrediente;/ferramentas/conversor-medidas;P0;;;;nao_medido
+medidas;1 colher de sopa em gramas;conversão dependente ingrediente;/ferramentas/conversor-medidas;P0;;;;nao_medido
+medidas;quantos ml tem uma xícara;volume padrão a selecionar;/ferramentas/conversor-medidas;P0;;;;nao_medido
+medidas;converter gramas em xícaras;conversão por ingrediente;/ferramentas/conversor-medidas;P0;;;;nao_medido
+porcoes;calculadora de porções de receita;escalar rendimento;/ferramentas/calculadora-porcoes;P0;;;;nao_medido
+porcoes;como dobrar uma receita;escalar rendimento;/ferramentas/calculadora-porcoes;P0;;;;nao_medido
+porcoes;como fazer meia receita;escalar rendimento;/ferramentas/calculadora-porcoes;P0;;;;nao_medido
+despensa;receitas com ingredientes que tenho em casa;buscar pratos;/ferramentas/o-que-cozinhar;P0;;;;nao_medido
+despensa;o que cozinhar hoje com o que tenho;buscar pratos;/ferramentas/o-que-cozinhar;P0;;;;nao_medido
+despensa;receitas por ingredientes;buscar pratos;/ferramentas/o-que-cozinhar;P0;;;;nao_medido
+despensa;o que fazer com ovo e aveia;buscar pratos com filtros;/ferramentas/o-que-cozinhar;P0;;;;nao_medido
+importacao;como salvar receitas do Instagram;guardar receita;/ferramentas/importar-receitas;P0 condicional;;;;nao_medido
+importacao;importar receitas do TikTok;guardar receita;/ferramentas/importar-receitas;P0 condicional;;;;nao_medido
+importacao;organizador de receitas online;guardar coleção;/meu-livro-de-receitas;P0;;;;nao_medido
+importacao;livro de receitas digital;guardar coleção;/meu-livro-de-receitas;P0;;;;nao_medido
+compras;lista de compras a partir de receitas;organizar compra;/ferramentas/lista-compras;P0;;;;nao_medido
+compras;como montar lista de compras para semana;organizar compra;/blog/lista-compras-semana;P0;;;;nao_medido
+custo;calculadora de custo de receita;calcular ingredientes;/ferramentas/custo-receita;P1;;;;nao_medido
+custo;como calcular custo por porção;calcular rendimento e custo;/ferramentas/custo-receita;P1;;;;nao_medido
+receitas;receitas fáceis para o dia a dia;descobrir receitas;/receitas;P1;;;;nao_medido
+receitas;receitas de marmita para semana;descobrir coleção curada;/receitas/marmitas;P1;;;;nao_medido
+receitas;receitas econômicas;descobrir coleção curada;/receitas/economicas;P1;;;;nao_medido
+editorial;como substituir ovo em receita;aprender técnica contextual;/blog/substituicoes-culinarias;P1;;;;nao_medido
+editorial;como aproveitar sobras de alimentos;aprender técnica segura;/blog/aproveitamento-de-alimentos;P1;;;;nao_medido
