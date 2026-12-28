@@ -1,4 +1,4 @@
-# Recipfy — Discovery R01–R02
+# Recipfy — Discovery R01–R03
 **Data:** 28/12/2026 · **Status:** discovery, sem aplicação implementada.
 
 Recipfy é um produto gratuito e independente do ecossistema Satortenet (7VENBOX), anteriormente chamado RecipMe. Sua missão é conectar descoberta, captura, organização e preparo de receitas, comunidade culinária e ferramentas de composição nutricional. O diferencial é o caminho Instagram → Muse → Recipfy → MyFitPenPal, mediante autorização.
@@ -18,10 +18,17 @@ Recipfy é um produto gratuito e independente do ecossistema Satortenet (7VENBOX
 
 **Atenção:** encontrados projetos de receitas com o nome Recipfy. Marca provisória até verificação formal; nenhuma mudança de nome executada. Volumes de busca ainda não medidos.
 
+## R03 — Prova de conceito MCP
+- [Relatório e resultados](docs/discovery/RECIPFY_R03_MCP_PROVA_DE_CONCEITO.md)
+- [Gates externos Muse e MyFitPenPal](docs/discovery/RECIPFY_R03_MUSE_E_MYFITPENPAL_GATE.md)
+- [Código e instruções locais](poc/r03_mcp/README.md) · [27 verificações executadas](poc/r03_mcp/TEST_RESULTS.txt)
+
+**R03:** prova de conceito local com SDK e HTTP reais, dados sintéticos e entrega simulada. Muse, OAuth real e MyFitPenPal ainda não homologados.
+
 ## Referências
 - Core: https://github.com/jukazilli/7venbox
 - Contrato de integração v1.0: https://github.com/jukazilli/7venbox/blob/7ca59eea63bd50f6e84616bba8d9977aa5457848/docs/architecture/SATORTENET_APP_CONTRACT.md
 - MyFitPenPal: https://github.com/jukazilli/MyFitPenPal
 - Domínio candidato: recipfy.satortenet.com
 
-O repositório contém apenas documentação de discovery. Nenhuma infraestrutura, integração, envio à Meta, API, MCP, identidade visual definitiva ou alteração no core foi realizada. Decisões técnicas propostas ainda precisam ser validadas. Não guardar credenciais, dados pessoais ou dados de saúde no Git. O nome de marca é definido pelo titular; disponibilidade jurídica e de domínio ainda devem ser verificadas.
+O repositório contém documentação de discovery e uma prova MCP exclusivamente local. Nenhuma infraestrutura remota, integração externa, envio à Meta, API comercial, identidade visual definitiva ou alteração no core foi realizada. Decisões técnicas propostas ainda precisam ser validadas. Não guardar credenciais, dados pessoais ou dados de saúde no Git. O nome de marca é definido pelo titular; disponibilidade jurídica e de domínio ainda devem ser verificadas.

@@ -1,0 +1,28 @@
+PASS 01 HTTP unauthenticated request denied
+PASS 02 invalid bearer denied
+PASS 03 SDK initialize 3 clients (protocol 2025-11-25)
+PASS 04 7 MCP tools and annotations
+PASS 05 read-only catalog fixture found
+PASS 06 macro arithmetic deterministic, 190 kcal / 2
+PASS 07 unknown ingredient marked incomplete
+PASS 08 negative quantity rejected
+PASS 09 read-only token cannot import
+PASS 10 untrusted URL rejected
+PASS 11 import creates private draft
+PASS 12 idempotent import
+PASS 13 same key changed payload conflict
+PASS 14 account B cannot read
+PASS 15 account B cannot save
+PASS 16 incomplete recipe cannot be saved
+PASS 17 complete recipe saved
+PASS 18 without grant cannot deliver
+PASS 19 without trusted approval cannot deliver
+PASS 20 account B cannot transfer A recipe
+PASS 21 local simulation explicit; no external write or consumption
+PASS 22 same transfer replay same ID
+PASS 23 one-time approval cannot start new transfer
+PASS 24 account B cannot read delivery
+PASS 25 owner reads delivery status
+PASS 26 revoked grant stops replay
+PASS 27 SQLite persisted two recipes and one simulated delivery
+RESULT: 27 checks passed; no external systems accessed
