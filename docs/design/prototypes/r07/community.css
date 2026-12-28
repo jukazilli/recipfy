@@ -37,3 +37,15 @@
 .comment-actions .mdi{width:16px;height:16px}
 .social-icon{min-width:36px;min-height:36px}
 @media(pointer:coarse){.social-icon,.dialog-close,.recipe-save{min-width:44px;min-height:44px}.ingredient-remove{min-height:44px}}
+
+/* R07.4 — optional nutrition fields shared by both recipe editors. */
+.nutrition-fields{margin:0;padding:16px;border:1px solid var(--line);border-radius:14px;min-width:0;display:grid;gap:10px}
+.nutrition-fields legend{font-weight:700;padding:0 7px}
+.nutrition-fields legend .small{font-weight:400}
+.nutrition-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:0}
+.nutrition-grid .field{min-width:0;width:100%}
+.nutrition-summary{padding:16px;border-radius:14px;background:var(--mint);margin:16px 0}
+.nutrition-summary dl{margin-top:12px}
+.nutrition-summary dt{font-size:13px;color:var(--muted)}
+.nutrition-summary dd{margin:2px 0 0;font-weight:700}
+@media(max-width:400px){.nutrition-fields{padding:12px}.nutrition-grid{grid-template-columns:1fr}}
