@@ -15,3 +15,10 @@
 .mobile-social-search{display:none}
 @media(max-width:900px){.mobile-social-search{display:block;margin-bottom:12px}}
 .mdi{display:inline-block;flex:none;width:24px;height:24px;fill:currentColor;stroke:none;vertical-align:middle;pointer-events:none}.si.mdi{width:21px;height:21px;stroke:none;fill:currentColor}.social-icon.on .si.mdi{fill:#c75246;stroke:none}.social-icon.book.on .si.mdi{fill:#245846;stroke:none}.tool-icon .mdi{width:27px;height:27px}.mobile-nav .mdi{width:23px;height:23px}.heart .mdi{width:23px;height:23px}.recipe-copy .meta .mdi{width:16px;height:16px}.feature-art .mdi{width:60px;height:60px;opacity:.9;margin:10px}.comment-actions .si{width:16px;height:16px}.dialog-close .mdi{width:25px;height:25px}
+/* R07.1 — typographic wordmark; editorial serif + subtle italic ending. */
+.brand{display:inline-flex;align-items:center;gap:0;font-family:Georgia,'Times New Roman',serif;font-size:36px;font-weight:700;font-style:normal;line-height:1;letter-spacing:-.075em;color:var(--green);white-space:nowrap;padding-block:4px}
+.brand .wordmark{display:inline-block;letter-spacing:inherit}
+.brand .wordmark em{font-style:italic;font-weight:inherit;letter-spacing:-.095em}
+.brand .wordmark-dot{color:var(--orange);font-style:normal;padding-left:1px}
+.footer .brand{font-size:34px}
+@media(max-width:600px){.header .brand{font-size:31px}.footer .brand{font-size:30px}}
