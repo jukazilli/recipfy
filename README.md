@@ -1,4 +1,4 @@
-# Recipfy — Discovery R01–R06
+# Recipfy — Discovery R01–R07
 **Data:** 28/12/2026 · **Status:** discovery, sem aplicação implementada.
 
 Recipfy é um produto gratuito e independente do ecossistema Satortenet (7VENBOX), anteriormente chamado RecipMe. Sua missão é conectar descoberta, captura, organização e preparo de receitas, comunidade culinária e ferramentas de composição nutricional. O diferencial é o caminho Instagram → Muse → Recipfy → MyFitPenPal, mediante autorização.
@@ -48,6 +48,13 @@ Recipfy é um produto gratuito e independente do ecossistema Satortenet (7VENBOX
 - [Brief, fluxos e validação do protótipo](docs/design/RECIPFY_R06_DESIGN_E_PROTOTIPO.md)
 
 **R06:** protótipo UI responsivo e local em memória, sem backend, SSO real, MCP real, publicação comunitária ou dados nutricionais validados. Marca e aparência provisórias para aprovação. 
+
+## R07 — Comunidade e refinamento
+- [Protótipo R07 (HTML, CSS, JS, ícones e fotografias)](docs/design/prototypes/r07)
+- [UX, CRUDs e matriz de happy/sad paths](docs/design/RECIPFY_R07_COMUNIDADE_CRUDS.md)
+- [Engenharia do feed, mídia, bibliotecas e custos](docs/design/RECIPFY_R07_FEED_E_MIDIA.md)
+
+**R07:** nova comunidade centrada em imagens, inscrições, interações, criação de versão de receita e MDI 7.4.47. Demonstração em memória; implementação real sujeita aos gates R05. Preservada a versão R06 para comparação.
 
 ## Referências
 - Core: https://github.com/jukazilli/7venbox
