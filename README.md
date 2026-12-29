@@ -1,7 +1,16 @@
-# Recipfy — Discovery R01–R07
-**Data:** 28/12/2026 · **Status:** discovery, sem aplicação implementada.
+# Recipfy — Discovery, protótipo aprovado R11 e handoff R12
+**Data:** 28/12/2026 · **Status:** protótipo R11 aprovado; handoff R12 planejado, sem aplicação de produção implementada.
 
 Recipfy é um produto gratuito e independente do ecossistema Satortenet (7VENBOX), anteriormente chamado RecipMe. Sua missão é conectar descoberta, captura, organização e preparo de receitas, comunidade culinária e ferramentas de composição nutricional. O diferencial é o caminho Instagram → Muse → Recipfy → MyFitPenPal, mediante autorização.
+
+## Começar aqui — Gemini / handoff R12
+- [Prompt de continuidade](docs/handoff/PROMPT_GEMINI_RECIPFY_R12.md)
+- [Plano de engenharia e gates](docs/handoff/RECIPFY_R12_PLANO_DE_ENGENHARIA.md)
+- [Contrato candidato MCP / toolset](docs/handoff/RECIPFY_R12_MCP_CONTRATO.md)
+- [Conectores ChatGPT/Muse e homologação Satortenet](docs/handoff/RECIPFY_R12_CONECTORES_E_HOMOLOGACAO.md)
+- [Protótipo R11 aprovado (HTML)](docs/design/prototypes/r07/index.html) · [Blog](docs/design/prototypes/r07/blog/index.html) · [Notas R11](docs/design/RECIPFY_R11_FEED_BLOG.md) · [Preview privado](https://recipfy-r06.juliano-zilli.chatgpt.site)
+  
+Ordem mandatória: planejamento e aprovação → fundação → código de produto → hardening e integração de domínio → MCP por último → propagação Satortenet e submissões autorizadas. Baseline R11 no commit d8d4e146facc664804b9ace160527377371263cd. Nenhum conector real nem API de produção implantados.
 
 ## Documentação
 - [Visão e escopo de produto](docs/discovery/RECIPFY_R01_VISAO_E_ESCOPO.md)
@@ -62,4 +71,4 @@ Recipfy é um produto gratuito e independente do ecossistema Satortenet (7VENBOX
 - MyFitPenPal: https://github.com/jukazilli/MyFitPenPal
 - Domínio candidato: recipfy.satortenet.com
 
-O repositório contém documentação de discovery e uma prova MCP exclusivamente local. Nenhuma infraestrutura remota, integração externa, envio à Meta, API comercial, identidade visual definitiva ou alteração no core foi realizada. Decisões técnicas propostas ainda precisam ser validadas. Não guardar credenciais, dados pessoais ou dados de saúde no Git. O nome de marca é definido pelo titular; disponibilidade jurídica e de domínio ainda devem ser verificadas.
+O repositório contém documentação de discovery e uma prova MCP exclusivamente local. Nenhuma infraestrutura remota, integração externa, envio à Meta, API comercial, alteração no core foi realizada. A identidade visual do protótipo R11 foi aprovada pelo titular; a disponibilidade legal da marca é pendente. Decisões técnicas propostas ainda precisam ser validadas. Não guardar credenciais, dados pessoais ou dados de saúde no Git. O nome de marca é definido pelo titular; disponibilidade jurídica e de domínio ainda devem ser verificadas.
